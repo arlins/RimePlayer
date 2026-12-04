@@ -1,0 +1,12 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# FFmpeg prebuilt binaries (built locally via scripts)
+app/src/main/cpp/jniLibs/ffmpeg/
