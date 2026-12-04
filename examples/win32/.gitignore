@@ -1,0 +1,8 @@
+/bin
+
+*.sln
+*.vcxproj*
+
+Debug
+Release
+build
