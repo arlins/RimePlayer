@@ -1,0 +1,13 @@
+/bin
+
+*.sln
+*.vcxproj*
+
+
+**/xcuserdata/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+
+Debug
+Release
+build
