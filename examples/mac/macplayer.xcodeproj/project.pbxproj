@@ -1,0 +1,446 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DA1C9AF330AB05A100CD6AAF /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DA1C9AF230AB05A100CD6AAF /* AVFoundation.framework */; };
+		DAC4038E30ACF2B1009AABDD /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DAD4EC3730AA1C0500493DCE /* AudioToolbox.framework */; };
+		DAC4039030ACF2BC009AABDD /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DAC4038F30ACF2BC009AABDD /* Security.framework */; };
+		DAC4039230ACF2D1009AABDD /* CoreFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DAC4039130ACF2D1009AABDD /* CoreFoundation.framework */; };
+		DAD4EC2830AA1BB400493DCE /* libavcodec.a in Frameworks */ = {isa = PBXBuildFile; fileRef = DAD4EC2430AA1B9F00493DCE /* libavcodec.a */; };
+		DAD4EC2B30AA1BC300493DCE /* libavformat.a in Frameworks */ = {isa = PBXBuildFile; fileRef = DAD4EC2130AA1B9F00493DCE /* libavformat.a */; };
+		DAD4EC2C30AA1BC300493DCE /* libavutil.a in Frameworks */ = {isa = PBXBuildFile; fileRef = DAD4EC2530AA1B9F00493DCE /* libavutil.a */; };
+		DAD4EC2E30AA1BC300493DCE /* libswresample.a in Frameworks */ = {isa = PBXBuildFile; fileRef = DAD4EC2230AA1B9F00493DCE /* libswresample.a */; };
+		DAD4EC2F30AA1BC300493DCE /* libswscale.a in Frameworks */ = {isa = PBXBuildFile; fileRef = DAD4EC2330AA1B9F00493DCE /* libswscale.a */; };
+		DAD4EC3130AA1BD900493DCE /* CoreMedia.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DAD4EC3030AA1BD900493DCE /* CoreMedia.framework */; };
+		DAD4EC3330AA1BE100493DCE /* CoreAudio.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DAD4EC3230AA1BE100493DCE /* CoreAudio.framework */; };
+		DAD4EC3430AA1BF300493DCE /* CoreAudio.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DAD4EC3230AA1BE100493DCE /* CoreAudio.framework */; };
+		DAD4EC3630AA1C0000493DCE /* CoreVideo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DAD4EC3530AA1C0000493DCE /* CoreVideo.framework */; };
+		DAD4EC3830AA1C0500493DCE /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DAD4EC3730AA1C0500493DCE /* AudioToolbox.framework */; };
+		DAD4EC3A30AA1C0B00493DCE /* VideoToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DAD4EC3930AA1C0B00493DCE /* VideoToolbox.framework */; };
+		DAD4EC5230AA303100493DCE /* libz.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = DAD4EC3C30AA1C3500493DCE /* libz.tbd */; };
+		DAD4EC5330AA303700493DCE /* libbz2.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = DAD4EC3B30AA1C2B00493DCE /* libbz2.tbd */; };
+		DAD4EC5630AA306600493DCE /* liblzma.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = DAD4EC5530AA305200493DCE /* liblzma.tbd */; };
+		DAD4EC5730AA307500493DCE /* libiconv.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = DAD4EC5430AA304900493DCE /* libiconv.tbd */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		DA1C9AF230AB05A100CD6AAF /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		DAC4038F30ACF2BC009AABDD /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		DAC4039130ACF2D1009AABDD /* CoreFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreFoundation.framework; path = System/Library/Frameworks/CoreFoundation.framework; sourceTree = SDKROOT; };
+		DAD4EBFD30AA1A3100493DCE /* macplayer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = macplayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DAD4EC2030AA1B9F00493DCE /* libavfilter.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libavfilter.a; path = ../libs/ffmpeg/lib/libavfilter.a; sourceTree = "<group>"; };
+		DAD4EC2130AA1B9F00493DCE /* libavformat.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libavformat.a; path = ../libs/ffmpeg/lib/libavformat.a; sourceTree = "<group>"; };
+		DAD4EC2230AA1B9F00493DCE /* libswresample.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libswresample.a; path = ../libs/ffmpeg/lib/libswresample.a; sourceTree = "<group>"; };
+		DAD4EC2330AA1B9F00493DCE /* libswscale.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libswscale.a; path = ../libs/ffmpeg/lib/libswscale.a; sourceTree = "<group>"; };
+		DAD4EC2430AA1B9F00493DCE /* libavcodec.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libavcodec.a; path = ../libs/ffmpeg/lib/libavcodec.a; sourceTree = "<group>"; };
+		DAD4EC2530AA1B9F00493DCE /* libavutil.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libavutil.a; path = ../libs/ffmpeg/lib/libavutil.a; sourceTree = "<group>"; };
+		DAD4EC2630AA1B9F00493DCE /* libavdevice.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libavdevice.a; path = ../libs/ffmpeg/lib/libavdevice.a; sourceTree = "<group>"; };
+		DAD4EC2730AA1B9F00493DCE /* libpostproc.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libpostproc.a; path = ../libs/ffmpeg/lib/libpostproc.a; sourceTree = "<group>"; };
+		DAD4EC3030AA1BD900493DCE /* CoreMedia.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMedia.framework; path = System/Library/Frameworks/CoreMedia.framework; sourceTree = SDKROOT; };
+		DAD4EC3230AA1BE100493DCE /* CoreAudio.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreAudio.framework; path = System/Library/Frameworks/CoreAudio.framework; sourceTree = SDKROOT; };
+		DAD4EC3530AA1C0000493DCE /* CoreVideo.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreVideo.framework; path = System/Library/Frameworks/CoreVideo.framework; sourceTree = SDKROOT; };
+		DAD4EC3730AA1C0500493DCE /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		DAD4EC3930AA1C0B00493DCE /* VideoToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = VideoToolbox.framework; path = System/Library/Frameworks/VideoToolbox.framework; sourceTree = SDKROOT; };
+		DAD4EC3B30AA1C2B00493DCE /* libbz2.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libbz2.tbd; path = usr/lib/libbz2.tbd; sourceTree = SDKROOT; };
+		DAD4EC3C30AA1C3500493DCE /* libz.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.tbd; path = usr/lib/libz.tbd; sourceTree = SDKROOT; };
+		DAD4EC5430AA304900493DCE /* libiconv.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libiconv.tbd; path = usr/lib/libiconv.tbd; sourceTree = SDKROOT; };
+		DAD4EC5530AA305200493DCE /* liblzma.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = liblzma.tbd; path = usr/lib/liblzma.tbd; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		DAD4EBFF30AA1A3100493DCE /* player */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = player;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DAD4EBFA30AA1A3100493DCE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DAD4EC2C30AA1BC300493DCE /* libavutil.a in Frameworks */,
+				DA1C9AF330AB05A100CD6AAF /* AVFoundation.framework in Frameworks */,
+				DAC4039030ACF2BC009AABDD /* Security.framework in Frameworks */,
+				DAD4EC3130AA1BD900493DCE /* CoreMedia.framework in Frameworks */,
+				DAD4EC5230AA303100493DCE /* libz.tbd in Frameworks */,
+				DAC4039230ACF2D1009AABDD /* CoreFoundation.framework in Frameworks */,
+				DAC4038E30ACF2B1009AABDD /* AudioToolbox.framework in Frameworks */,
+				DAD4EC5730AA307500493DCE /* libiconv.tbd in Frameworks */,
+				DAD4EC3830AA1C0500493DCE /* AudioToolbox.framework in Frameworks */,
+				DAD4EC5630AA306600493DCE /* liblzma.tbd in Frameworks */,
+				DAD4EC5330AA303700493DCE /* libbz2.tbd in Frameworks */,
+				DAD4EC2F30AA1BC300493DCE /* libswscale.a in Frameworks */,
+				DAD4EC3430AA1BF300493DCE /* CoreAudio.framework in Frameworks */,
+				DAD4EC3A30AA1C0B00493DCE /* VideoToolbox.framework in Frameworks */,
+				DAD4EC2830AA1BB400493DCE /* libavcodec.a in Frameworks */,
+				DAD4EC2E30AA1BC300493DCE /* libswresample.a in Frameworks */,
+				DAD4EC3330AA1BE100493DCE /* CoreAudio.framework in Frameworks */,
+				DAD4EC2B30AA1BC300493DCE /* libavformat.a in Frameworks */,
+				DAD4EC3630AA1C0000493DCE /* CoreVideo.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DAD4EBF430AA1A3100493DCE = {
+			isa = PBXGroup;
+			children = (
+				DAD4EBFF30AA1A3100493DCE /* player */,
+				DAD4EC1F30AA1B9F00493DCE /* Frameworks */,
+				DAD4EBFE30AA1A3100493DCE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DAD4EBFE30AA1A3100493DCE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DAD4EBFD30AA1A3100493DCE /* macplayer.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DAD4EC1F30AA1B9F00493DCE /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DAC4039130ACF2D1009AABDD /* CoreFoundation.framework */,
+				DAC4038F30ACF2BC009AABDD /* Security.framework */,
+				DA1C9AF230AB05A100CD6AAF /* AVFoundation.framework */,
+				DAD4EC5530AA305200493DCE /* liblzma.tbd */,
+				DAD4EC5430AA304900493DCE /* libiconv.tbd */,
+				DAD4EC3C30AA1C3500493DCE /* libz.tbd */,
+				DAD4EC3B30AA1C2B00493DCE /* libbz2.tbd */,
+				DAD4EC3930AA1C0B00493DCE /* VideoToolbox.framework */,
+				DAD4EC3730AA1C0500493DCE /* AudioToolbox.framework */,
+				DAD4EC3530AA1C0000493DCE /* CoreVideo.framework */,
+				DAD4EC3230AA1BE100493DCE /* CoreAudio.framework */,
+				DAD4EC3030AA1BD900493DCE /* CoreMedia.framework */,
+				DAD4EC2430AA1B9F00493DCE /* libavcodec.a */,
+				DAD4EC2630AA1B9F00493DCE /* libavdevice.a */,
+				DAD4EC2030AA1B9F00493DCE /* libavfilter.a */,
+				DAD4EC2130AA1B9F00493DCE /* libavformat.a */,
+				DAD4EC2530AA1B9F00493DCE /* libavutil.a */,
+				DAD4EC2730AA1B9F00493DCE /* libpostproc.a */,
+				DAD4EC2230AA1B9F00493DCE /* libswresample.a */,
+				DAD4EC2330AA1B9F00493DCE /* libswscale.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DAD4EBFC30AA1A3100493DCE /* macplayer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DAD4EC0F30AA1A3400493DCE /* Build configuration list for PBXNativeTarget "macplayer" */;
+			buildPhases = (
+				DAD4EBF930AA1A3100493DCE /* Sources */,
+				DAD4EBFA30AA1A3100493DCE /* Frameworks */,
+				DAD4EBFB30AA1A3100493DCE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				DAD4EBFF30AA1A3100493DCE /* player */,
+			);
+			name = macplayer;
+			packageProductDependencies = (
+			);
+			productName = macplayer;
+			productReference = DAD4EBFD30AA1A3100493DCE /* macplayer.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DAD4EBF530AA1A3100493DCE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					DAD4EBFC30AA1A3100493DCE = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = DAD4EBF830AA1A3100493DCE /* Build configuration list for PBXProject "macplayer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DAD4EBF430AA1A3100493DCE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DAD4EBFE30AA1A3100493DCE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DAD4EBFC30AA1A3100493DCE /* macplayer */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DAD4EBFB30AA1A3100493DCE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DAD4EBF930AA1A3100493DCE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		DAD4EC0D30AA1A3400493DCE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++14";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LIBRARY_SEARCH_PATHS = "$(PROJECT_DIR)/libs/ffmpeg/lib";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		DAD4EC0E30AA1A3400493DCE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++14";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LIBRARY_SEARCH_PATHS = "$(PROJECT_DIR)/libs/ffmpeg/lib";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		DAD4EC1030AA1A3400493DCE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_FILE_ACCESS_DOWNLOADS_FOLDER = readwrite;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/libs/ffmpeg/include",
+					../../rimeplayer/include,
+				);
+				INFOPLIST_KEY_CFBundleDisplayName = RimePlayer;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.demo.mac.player;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		DAD4EC1130AA1A3400493DCE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_FILE_ACCESS_DOWNLOADS_FOLDER = readwrite;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/libs/ffmpeg/include",
+					../../rimeplayer/include,
+				);
+				INFOPLIST_KEY_CFBundleDisplayName = RimePlayer;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.demo.mac.player;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DAD4EBF830AA1A3100493DCE /* Build configuration list for PBXProject "macplayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DAD4EC0D30AA1A3400493DCE /* Debug */,
+				DAD4EC0E30AA1A3400493DCE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DAD4EC0F30AA1A3400493DCE /* Build configuration list for PBXNativeTarget "macplayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DAD4EC1030AA1A3400493DCE /* Debug */,
+				DAD4EC1130AA1A3400493DCE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DAD4EBF530AA1A3100493DCE /* Project object */;
+}

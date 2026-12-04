@@ -1,0 +1,12 @@
+/bin
+
+*.sln
+*.vcxproj*
+
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+Debug
+Release
+build
