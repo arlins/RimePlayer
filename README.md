@@ -121,7 +121,8 @@ Android
 
 * [**FFmpeg**](https://ffmpeg.org) (`6.1.2`): Core demuxing and codec library
 * [**miniaudio**](https://github.com/mackron/miniaudio): Lightweight cross-platform audio playback library
-* [**SignalsmithStretch**](https://github.com/Signalsmith-Audio/signalsmith-stretch): High-quality cross-platform C++ audio time-stretching library
+* [**SignalsmithStretch**](https://github.com/Signalsmith-Audio/signalsmith-stretch): Cross-platform C++ audio time-stretching library
+* [**stb**](https://github.com/nothings/stb): Cross-platform C/C++ libraries (used for snapshot saving in examples only)
 
 > **Note**: `miniaudio` and `SignalsmithStretch` are already bundled in the source tree. Only the **FFmpeg binaries** need to be built beforehand.
 
@@ -224,3 +225,4 @@ This project is licensed under **[LGPLv2.1 or later](LICENSE)**. When using or d
 * [**FFmpeg**](https://ffmpeg.org) (`6.1.2`)
 * [**miniaudio**](https://github.com/mackron/miniaudio)
 * [**SignalsmithStretch**](https://github.com/Signalsmith-Audio/signalsmith-stretch)
+* [**stb**](https://github.com/nothings/stb)
