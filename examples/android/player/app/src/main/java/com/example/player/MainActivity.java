@@ -34,9 +34,7 @@ public class MainActivity extends AppCompatActivity {
     private boolean initialOpenTriggered = false;
 
     private String getStreamUrl() {
-        String localPath = "/storage/emulated/0/Download/MediaPlayer/moon-20s.mp4";
-        String httpUrl = "http://192.168.31.187/moon-20s.mp4";
-        String httpsUrl = "https://vjs.zencdn.net/v/oceans.mp4";
+        String localPath = "/storage/emulated/0/Download/MediaPlayer/test.mp4";
         return localPath;
     }
 

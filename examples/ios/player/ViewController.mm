@@ -22,29 +22,7 @@
 }
 
 - (NSString*) getStreamURL {
-    const char* TEST_URLS1[] = {
-        /*00*/"moon2.mp4",
-        /*01*/"moon-10s.mp4",
-        /*02*/"moon-10s-mono.mp4",
-        /*03*/"moon-10s-noaudio.mp4",
-        /*04*/"moon-10s-stereo.wav",
-        /*05*/"moon-20s.mp4",
-        /*06*/"moon-20s-noaudio.mp4",
-        /*07*/"moon-30s.mp4",
-        /*08*/"sync_test_1min.mp4",
-    };
-    const char* TEST_URLS2[] = {
-        /*00*/"rtmp://127.0.0.1:1935/live/test", // rtmp
-        /*01*/"rtmp://liteavapp.qcloud.com/live/liteavdemoplayerstreamid",
-        /*02*/"http://192.168.31.187/moon-20s.mp4", // mp4
-        /*03*/"http://127.0.0.1/moon-20s-noaudio.mp4",
-        /*04*/"https://vjs.zencdn.net/v/oceans.mp4",
-        /*05*/"http://devimages.apple.com/iphone/samples/bipbop/gear3/prog_index.m3u8", // m3u8
-        /*06*/"https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/master.m3u8",
-        /*07*/"https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/v5/prog_index.m3u8",
-    };
-    
-    NSString *fileName = [NSString stringWithUTF8String:TEST_URLS1[5]];
+    NSString *fileName = @"https://vjs.zencdn.net/v/oceans.mp4";
     NSString *fullPath = fileName;
     if (![fileName containsString:@"://"]) { // Local files
         fullPath = [[NSBundle mainBundle] pathForResource:[fileName stringByDeletingPathExtension]

@@ -20,29 +20,8 @@
 }
 
 - (NSString*) getStreamURL {
-    const char* TEST_URLS1[] = {
-        /*00*/"/Users/arlin/Downloads/res/moon2.mp4",
-        /*01*/"/Users/arlin/Downloads/res/moon-10s.mp4",
-        /*02*/"/Users/arlin/Downloads/res/moon-10s-mono.mp4",
-        /*03*/"/Users/arlin/Downloads/res/moon-10s-noaudio.mp4",
-        /*04*/"/Users/arlin/Downloads/res/moon-10s-stereo.wav",
-        /*05*/"/Users/arlin/Downloads/res/moon-20s.mp4",
-        /*06*/"/Users/arlin/Downloads/res/moon-20s-noaudio.mp4",
-        /*07*/"/Users/arlin/Downloads/res/moon-30s.mp4",
-        /*08*/"/Users/arlin/Downloads/res/sync_test_1min.mp4",
-    };
-    const char* TEST_URLS2[] = {
-        /*00*/"rtmp://127.0.0.1:1935/live/test", // rtmp
-        /*01*/"rtmp://liteavapp.qcloud.com/live/liteavdemoplayerstreamid",
-        /*02*/"http://192.168.31.187/moon-20s.mp4", // mp4
-        /*03*/"http://127.0.0.1/moon-20s-noaudio.mp4",
-        /*04*/"https://vjs.zencdn.net/v/oceans.mp4",
-        /*05*/"http://devimages.apple.com/iphone/samples/bipbop/gear3/prog_index.m3u8", // m3u8
-        /*06*/"https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/master.m3u8",
-        /*07*/"https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/v5/prog_index.m3u8",
-    };
-    
-    return [[NSString alloc] initWithUTF8String:TEST_URLS1[5]];
+    NSString *fileName = @"https://vjs.zencdn.net/v/oceans.mp4";
+    return fileName;
 }
 
 - (void)viewDidLoad {

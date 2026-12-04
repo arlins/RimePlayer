@@ -37,31 +37,7 @@ int WINAPI WinMain(HINSTANCE h, HINSTANCE, LPSTR cmds, int show) {
         gdiplusToken = 0;
     }
 
-    const char* TEST_URLS1[] = {
-        /*00*/"D:/videos/moon2.mp4",
-        /*01*/"D:/videos/moon-10s.mp4",
-        /*02*/"D:/videos/moon-10s-mono.mp4",
-        /*03*/"D:/videos/moon-10s-noaudio.mp4",
-        /*04*/"D:/videos/moon-10s-stereo.wav",
-        /*05*/"D:/videos/moon-20s.mp4",
-        /*06*/"D:/videos/moon-20s-noaudio.mp4",
-        /*07*/"D:/videos/moon-30s.mp4",
-        /*08*/"D:/videos/sync_test_1min.mp4", 
-        /*09*/"D:/videos/4k-60fps.mp4", // 4K
-        /*10*/"D:/videos/8k-30fps.mp4" // 8K
-    };
-    const char* TEST_URLS2[] = {
-        /*00*/"rtmp://127.0.0.1:1935/live/test", // rtmp
-        /*01*/"rtmp://liteavapp.qcloud.com/live/liteavdemoplayerstreamid",
-        /*02*/"http://127.0.0.1/moon-20s.mp4", // mp4
-        /*03*/"http://127.0.0.1/moon-20s-noaudio.mp4",
-        /*04*/"https://vjs.zencdn.net/v/oceans.mp4",
-        /*05*/"http://devimages.apple.com/iphone/samples/bipbop/gear3/prog_index.m3u8", // m3u8
-        /*06*/"https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/master.m3u8",
-        /*07*/"https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/v5/prog_index.m3u8",
-    };
-
-    std::string url = (TEST_URLS1[5]);
+    std::string url = "https://vjs.zencdn.net/v/oceans.mp4";
 
     // Create player
     auto* player = new MediaPlayer<DX11Window>(640, 426);
