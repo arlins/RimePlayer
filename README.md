@@ -120,7 +120,7 @@ Android
 `RimePlayer` depends on three open-source libraries:
 
 * [**FFmpeg**](https://ffmpeg.org) (`6.1.2`): Core demuxing and codec library
-* [**miniaudio**](https://github.com/mackron/miniaudio): Lightweight cross-platform audio playback library
+* [**miniaudio**](https://github.com/mackron/miniaudio): Cross-platform audio playback library
 * [**SignalsmithStretch**](https://github.com/Signalsmith-Audio/signalsmith-stretch): Cross-platform C++ audio time-stretching library
 * [**stb**](https://github.com/nothings/stb): Cross-platform C/C++ libraries (used for snapshot saving in examples only)
 
