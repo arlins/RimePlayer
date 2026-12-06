@@ -99,7 +99,7 @@ Android
 * **Frame Download**: Copies hardware-decoded frames to CPU memory
 * **Background Recovery**: Decoder reconstruction for mobile background context loss
 * **Tight A/V Sync**: Audio-video synchronization within `10ms`
-* **Low Latency**: Millisecond-level control responsiveness
+* **Low Latency**: Microsecond-level control responsiveness
 
 ## 📁 Directory Structure
 
@@ -218,6 +218,10 @@ Android
 ### Linux
 
 Build the FFmpeg binaries manually, link the player core, and implement the platform adapter layer by referring to the other platform examples.
+
+### HarmonyOS
+
+No example is provided for this platform, but it should be straightforward to implement by referring to how it’s done on other platforms.
 
 ## 📜 License
 
