@@ -154,11 +154,12 @@ Android
 
 ### Android
 
-> **Note**: The following steps cross-compile Android binaries on **Windows**.
+> **Note**: The following steps cross-compile binaries on **Windows**.
 
-1. Run the build script to compile `ffmpeg-6.1.2`:
+1. Run the build script to compile `openssl-3.3.2` and `ffmpeg-6.1.2`:
 
    ```bash
+   ./ffmpeg/build_openssl_android_arm64_static.bat
    ./ffmpeg/build_ffmpeg_android_arm64_shared.bat
    ```
 
