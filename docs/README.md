@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/badge/license-LGPLv2.1%2B-blue.svg)](LICENSE)
 [![Standard](https://img.shields.io/badge/C%2B%2B-14%20%7C%2017%20%7C%2020-b30047.svg)](https://en.cppreference.com/w/cpp/14)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Darwin%20%7C%20Linux%20%7C%20Android%20%7C%20HarmonyOS%20%7C%20Unix-lightgrey.svg)]()
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20iOS%20%7C%20MacOS%20%7C%20Android%20%7C%20HarmonyOS%20%7C%20Linux%20%7C%20Unix-lightgrey.svg)]()
 
 `RimePlayer` is a high-performance, cross-platform multimedia player core built on [FFmpeg](https://ffmpeg.org) and written in **C++14**, supporting Windows, iOS, macOS, Android, Linux, and more. It uses [miniaudio](https://github.com/mackron/miniaudio) for audio playback and [SignalsmithStretch](https://github.com/Signalsmith-Audio/signalsmith-stretch) for pitch-preserving time stretching.
 
@@ -84,7 +84,7 @@ Android
 > See `examples/` for platform integrations (Windows, iOS, macOS, and Android, covering HW/SW decoding and CPU/GPU rendering). Other platforms like Linux can be easily adapted from these examples.
 
 ## 🎯 Key Features
-
+* **Supports Any Stream**: Whatever FFmpeg supports, including local files/RTMP/HTTPS...
 * **Playback Control**: Full lifecycle (`open`, `close`, `play`, `pause`)
 * **Accurate Seeking**: Fast, frame-chasing seek
 * **Buffering**: Network buffering state detection
@@ -95,11 +95,11 @@ Android
 * **Audio/Video Only**: Standalone audio-only or video-only playback
 * **Memory Efficiency**: Built-in object pooling to reduce heap allocations
 * **Hardware & Software Decoding**: Seamless switching between HW and SW decoders
-* **GPU & CPU Rendering**: Flexible GPU texture and CPU software rendering
+* **GPU & CPU Rendering**: Flexible GPU texture (Zero-Copy) and CPU software rendering
 * **Frame Download**: Copies hardware-decoded frames to CPU memory
 * **Background Recovery**: Decoder reconstruction for mobile background context loss
 * **Tight A/V Sync**: Audio-video synchronization within `10ms`
-* **Low Latency**: Millisecond-level control responsiveness
+* **Low Latency**: Microsecond-level control responsiveness
 
 ## 📁 Directory Structure
 
@@ -120,7 +120,7 @@ Android
 `RimePlayer` depends on three open-source libraries:
 
 * [**FFmpeg**](https://ffmpeg.org) (`6.1.2`): Core demuxing and codec library
-* [**miniaudio**](https://github.com/mackron/miniaudio): Lightweight cross-platform audio playback library
+* [**miniaudio**](https://github.com/mackron/miniaudio): Cross-platform audio playback library
 * [**SignalsmithStretch**](https://github.com/Signalsmith-Audio/signalsmith-stretch): Cross-platform C++ audio time-stretching library
 * [**stb**](https://github.com/nothings/stb): Cross-platform C/C++ libraries (used for snapshot saving in examples only)
 
@@ -154,11 +154,12 @@ Android
 
 ### Android
 
-> **Note**: The following steps cross-compile Android binaries on **Windows**.
+> **Note**: The following steps cross-compile binaries on **Windows**.
 
-1. Run the build script to compile `ffmpeg-6.1.2`:
+1. Run the build script to compile `openssl-3.3.2` and `ffmpeg-6.1.2`:
 
    ```bash
+   ./ffmpeg/build_openssl_android_arm64_static.bat
    ./ffmpeg/build_ffmpeg_android_arm64_shared.bat
    ```
 
@@ -217,6 +218,10 @@ Android
 ### Linux
 
 Build the FFmpeg binaries manually, link the player core, and implement the platform adapter layer by referring to the other platform examples.
+
+### HarmonyOS
+
+No example is provided for this platform, but it should be straightforward to implement by referring to how it’s done on other platforms.
 
 ## 📜 License
 
