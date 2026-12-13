@@ -425,6 +425,55 @@ inline RmAudioSpec audioSpecFromCodecContext(const AVCodecContext* codec_ctx) {
     return spec;
 }
 
+inline ColorTransferType getStreamColorTransfer(const RmVideoStream& video) {
+    if (video.color_trc == AVCOL_TRC_SMPTE2084) {
+        return ColorTransferTypePQ;
+    }
+    if (video.color_trc == AVCOL_TRC_ARIB_STD_B67) {
+        return ColorTransferTypeHLG;
+    }
+    return ColorTransferTypeSDR;
+}
+
+inline bool isHdrVideoStream(const RmVideoStream& video) {
+    return getStreamColorTransfer(video) != ColorTransferTypeSDR;
+}
+
+inline bool isHdrStreamInfo(const RmStreamInfo& info) {
+    if (!info.hasVideo()) {
+        return false;
+    }
+    return isHdrVideoStream(info.video);
+}
+
+inline ColorTransferType getFrameColorTransferType(const AVFrame* frame) {
+    if (!frame) {
+        return ColorTransferTypeSDR;
+    }
+
+    if (frame->color_trc == AVCOL_TRC_SMPTE2084) {
+        return ColorTransferTypePQ;
+    }
+    if (frame->color_trc == AVCOL_TRC_ARIB_STD_B67) {
+        return ColorTransferTypeHLG;
+    }
+
+    if (frame->color_trc == AVCOL_TRC_UNSPECIFIED) {
+        if (av_frame_get_side_data(frame, AV_FRAME_DATA_MASTERING_DISPLAY_METADATA) ||
+            av_frame_get_side_data(frame, AV_FRAME_DATA_CONTENT_LIGHT_LEVEL) ||
+            av_frame_get_side_data(frame, AV_FRAME_DATA_DYNAMIC_HDR_PLUS) ||
+            av_frame_get_side_data(frame, AV_FRAME_DATA_DOVI_METADATA)) {
+            return ColorTransferTypePQ;
+        }
+    }
+
+    return ColorTransferTypeSDR;
+}
+
+inline bool isHdrFrame(const AVFrame* frame) {
+    return getFrameColorTransferType(frame) != ColorTransferTypeSDR;
+}
+
 inline bool isVideoResolution1080P(int w, int h) {
     // 8K: 7680 * 4320
     // 4K: 3840 * 2160

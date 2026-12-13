@@ -2,9 +2,13 @@
 
 [![License](https://img.shields.io/badge/license-LGPLv2.1%2B-blue.svg)](LICENSE)
 [![Standard](https://img.shields.io/badge/C%2B%2B-14%20%7C%2017%20%7C%2020-b30047.svg)](https://en.cppreference.com/w/cpp/14)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20iOS%20%7C%20MacOS%20%7C%20Android%20%7C%20HarmonyOS%20%7C%20Linux%20%7C%20Unix-lightgrey.svg)]()
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20iOS%20%7C%20MacOS%20%7C%20Android%20%7C%20Linux%20%7C%20Unix-lightgrey.svg)]()
+
 
 `RimePlayer` is a high-performance, cross-platform multimedia player core built on [FFmpeg](https://ffmpeg.org) and written in **C++14**, supporting Windows, iOS, macOS, Android, Linux, and more. It uses [miniaudio](https://github.com/mackron/miniaudio) for audio playback and [SignalsmithStretch](https://github.com/Signalsmith-Audio/signalsmith-stretch) for pitch-preserving time stretching.
+
+<img src="docs/screenshots/ios-player.png" width="330"/>
+<img src="docs/screenshots/win-player.png" width="300"/>
 
 ## 🧩 Architecture
 
@@ -218,10 +222,6 @@ Android
 ### Linux
 
 Build the FFmpeg binaries manually, link the player core, and implement the platform adapter layer by referring to the other platform examples.
-
-### HarmonyOS
-
-No example is provided for this platform, but it should be straightforward to implement by referring to how it’s done on other platforms.
 
 ## 📜 License
 

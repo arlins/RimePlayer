@@ -987,7 +987,7 @@ protected:
 protected:
 	static constexpr UINT WM_WAKEUP_QUEUE = WM_USER + 100;
 	static constexpr UINT_PTR TIMER_DO_OPERATION = 100;
-	static constexpr char OP_MSG_WND_CLASS_NAME[] = "OperationMainQueueMsgWnd";
+	static constexpr wchar_t OP_MSG_WND_CLASS_NAME[] = L"RmOperationMainQueueMsgWnd";
 
 	HWND m_msgWnd{ NULL };
 
@@ -998,18 +998,18 @@ protected:
 
 		static std::once_flag once_flag_;
 		std::call_once(once_flag_, [] {
-			WNDCLASSEXA wc = { 0 };
+			WNDCLASSEXW wc = { 0 };
 			wc.cbSize = sizeof(wc);
 			wc.lpfnWndProc = &OperationNativeQueue::_msgWinProc;
 			wc.hInstance = GetModuleHandle(NULL);
 			wc.lpszClassName = OP_MSG_WND_CLASS_NAME;
-			RegisterClassExA(&wc);
+			RegisterClassExW(&wc);
 		});
 
-		m_msgWnd = CreateWindowExA(0, OP_MSG_WND_CLASS_NAME, "", 0,
+		m_msgWnd = CreateWindowExW(0, OP_MSG_WND_CLASS_NAME, L"", 0,
 			0, 0, 0, 0, HWND_MESSAGE, NULL, GetModuleHandle(NULL), NULL);
 		RM_ASSERT(m_msgWnd != NULL);
-		::SetWindowLongPtr(m_msgWnd, GWLP_USERDATA, reinterpret_cast<LPARAM>(this));
+		::SetWindowLongPtrW(m_msgWnd, GWLP_USERDATA, reinterpret_cast<LPARAM>(this));
 	}
 
 	void _platform_uninit() {
@@ -1030,7 +1030,7 @@ protected:
 		}
 		
 		rm_op_debug("Wake up native-queue");
-		return PostMessageA(m_msgWnd, WM_WAKEUP_QUEUE, NULL, NULL);
+		return PostMessage(m_msgWnd, WM_WAKEUP_QUEUE, NULL, NULL);
 	}
 
 	bool _platform_delayProcessOperations(long long fireTimeMs) {
@@ -1053,7 +1053,7 @@ protected:
 
 protected:
 	static LRESULT CALLBACK _msgWinProc(HWND hwnd, UINT uMsg, WPARAM wParam, LPARAM lParam) {
-		OperationNativeQueue* queue = reinterpret_cast<OperationNativeQueue*>(GetWindowLongPtrA(hwnd, GWLP_USERDATA));
+		OperationNativeQueue* queue = reinterpret_cast<OperationNativeQueue*>(GetWindowLongPtrW(hwnd, GWLP_USERDATA));
 		if (queue == nullptr) {
 			return ::DefWindowProc(hwnd, uMsg, wParam, lParam);
 		}

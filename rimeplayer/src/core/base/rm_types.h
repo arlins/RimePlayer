@@ -40,6 +40,13 @@ enum RmMediaType {
     RM_MEDIATYPE_AUDIO
 };
 
+// ColorTransferType
+enum ColorTransferType {
+    ColorTransferTypeSDR,
+    ColorTransferTypePQ,   // HDR10 / ST 2084
+    ColorTransferTypeHLG,  // HLG / ARIB STD-B67
+};
+
 // RmStreamState
 enum RmStreamState {
     RM_STREAM_OPENING,
@@ -165,6 +172,8 @@ struct RmVideoStream {
     enum AVFieldOrder field_order;
     enum AVColorSpace color_space;
     enum AVColorRange color_range;
+    enum AVColorTransferCharacteristic color_trc;
+    enum AVColorPrimaries color_primaries;
 
     int64_t duration;
     int64_t start_time;
@@ -182,6 +191,7 @@ struct RmVideoStream {
         format = AV_PIX_FMT_NONE;
         codec_type = AVMEDIA_TYPE_VIDEO;
         codec_id = AV_CODEC_ID_NONE;
+        
         codec_tag = 0;
         bit_rate = 0;
         sample_aspect_ratio = AVRational{ 0, 1 };
@@ -189,6 +199,8 @@ struct RmVideoStream {
         field_order = AV_FIELD_UNKNOWN;
         color_space = AVCOL_SPC_UNSPECIFIED;
         color_range = AVCOL_RANGE_UNSPECIFIED;
+        color_trc = AVCOL_TRC_UNSPECIFIED;
+        color_primaries = AVCOL_PRI_UNSPECIFIED;
 
         duration = 0;
         start_time = 0;
@@ -221,6 +233,8 @@ struct RmVideoStream {
         field_order = par->field_order;
         color_space = par->color_space;
         color_range = par->color_range;
+        color_trc = par->color_trc;
+        color_primaries = par->color_primaries;
     }
 
     bool isSame(const RmVideoStream& other) const {

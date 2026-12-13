@@ -144,11 +144,11 @@ public:
         });
     }
 
-    // 0-100
     int32_t getSpeed() const {
         return m_clock.getSpeed();
     }
 
+    // 0-100
     void setVolume(int32_t val) {
         postToControlThread([sp = shared_from_this(), val]{
             sp->_setVolume(val);
