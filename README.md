@@ -7,8 +7,8 @@
 
 `RimePlayer` is a high-performance, cross-platform multimedia player core built on [FFmpeg](https://ffmpeg.org) and written in **C++14**, supporting Windows, iOS, macOS, Android, Linux, and more. It uses [miniaudio](https://github.com/mackron/miniaudio) for audio playback and [SignalsmithStretch](https://github.com/Signalsmith-Audio/signalsmith-stretch) for pitch-preserving time stretching.
 
-<img src="docs/screenshots/ios-player.png" width="330"/>
-<img src="docs/screenshots/win-player.png" width="300"/>
+<img src="docs/screenshots/ios-player.png" width="450"/>
+<img src="docs/screenshots/win-player.png" width="450"/>
 
 ## 🧩 Architecture
 
